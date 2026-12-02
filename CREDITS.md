@@ -22,3 +22,9 @@
 - img/glamping/tent-meadow.jpg: Vojta.rydlo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Glamping_knezicky.jpg
 - img/kosmetika/hands-cream.jpg: Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Person_applies_cream_for_skin_from_a_jar_closeup.jpg
 - img/kosmetika/hands-cream-2.jpg: Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Woman_applies_cream_in_indoor_setting.jpg
+- img/salon/interior.jpg: Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Interior_view_of_modern_beauty_salon.jpg
+- img/salon/manicure.jpg: Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Nail_technician_applies_a_nail_design_at_a_manicure_table_during_a_salon_appointment.jpg
+- img/salon/hand.jpg: Stefany, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Nail_polish_for_new_years_eve.jpg
+- img/salon/brushes.jpg: ajay_suresh, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Makeup_Brushes_(51825380981).jpg
+- img/salon/brushes-window.jpg: Sodanie Chea from Norwalk, Ca, United States, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Day_225-_Makeup_Brush_Holder_(7952463962).jpg
+- img/salon/palette.jpg: geehairimages, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Eye_Makeup_Palette_and_Brush_Kit.jpg
