@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121610">
+  <meta name="description" content="Магистраль. Концепт сайта грузоперевозок с интерактивной сценой от погрузки до выезда.">
+  <title>Магистраль | Грузоперевозки</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" as="image" href="terminal.webp">
+  <link rel="stylesheet" href="site.css">
+  <script type="module" src="scene.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a class="wordmark" href="#home"><span class="mark" aria-hidden="true"></span>МАГИСТРАЛЬ</a>
+    <nav aria-label="Навигация">
+      <a href="#process">Как работаем</a><a href="#services">Услуги</a>
+    </nav>
+    <a class="top-link" href="../">Портфолио</a>
+  </header>
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy wrap">
+        <p class="eyebrow">Автомобильные грузоперевозки</p>
+        <h1 id="hero-title">Точность<br>в движении.</h1>
+        <p class="hero-summary">От схемы погрузки до выхода на трассу. Посмотрите, как груз готовится к рейсу.</p>
+        <a class="button" href="#process">Проследить путь груза</a>
+      </div>
+    </section>
+    <section class="process" id="process" aria-labelledby="process-title">
+      <div class="intro wrap">
+        <p class="eyebrow">От склада до трассы</p>
+        <h2 id="process-title">Как готовится рейс</h2>
+        <p>Прокручивайте страницу или выберите этап. Сцена покажет, что происходит с машиной и грузом.</p>
+      </div>
+      <div class="story">
+        <div class="stage">
+          <div class="viewport">
+            <img class="fallback" src="terminal.webp" alt="Грузовик на территории складского терминала">
+            <canvas id="scene" aria-hidden="true"></canvas>
+            <p class="scene-caption" hidden>3D-сцена недоступна на этом устройстве. Все этапы описаны ниже.</p>
+          </div>
+          <nav class="steps" aria-label="Этапы рейса">
+            <a href="#arrival">Прибытие</a><a href="#loading">Погрузка</a><a href="#balance">Развесовка</a><a href="#departure">Выезд</a>
+          </nav>
+        </div>
+        <div class="chapters">
+          <article id="arrival"><h3>Машина у терминала</h3><p>Машина подходит к зоне погрузки. Перед размещением груза сверяют габариты каждой грузовой единицы.</p></article>
+          <article id="loading"><h3>Каждому месту своя позиция</h3><p>Палеты размещают по схеме, чтобы груз можно было закрепить и выгрузить в нужной последовательности.</p></article>
+          <article id="balance"><h3>Вес распределяют по осям</h3><p>Положение тяжёлых грузовых мест корректируют до отправления. На схеме подсвечены оси, которые нужно проверить.</p></article>
+          <article id="departure"><h3>На маршрут</h3><p>После проверки креплений закрывают кузов. При выборе маршрута учитывают габариты машины и ограничения на дороге.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="services wrap" id="services" aria-labelledby="services-title">
+      <p class="eyebrow">Услуги</p>
+      <h2 id="services-title">Грузы, для которых важны детали</h2>
+      <div class="service-list">
+        <article><h3>Междугородние рейсы</h3><p>Отдельная машина для отправок между складами, производствами и распределительными центрами.</p></article>
+        <article><h3>Грузы на палетах</h3><p>Планирование места в кузове, последовательности загрузки и крепления палет.</p></article>
+        <article><h3>Нестандартные грузы</h3><p>Подбор транспорта и проверка ограничений по габаритам на маршруте.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap"><p>Магистраль · Концепт для портфолио</p><a href="../">Все примеры работ</a></div></footer>
+</body>
+</html>
